@@ -4,3 +4,4 @@ pytesseract
 numpy
 Pillow
 PyMuPDF
+language-tool-python
