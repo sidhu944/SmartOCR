@@ -4,4 +4,5 @@ pytesseract
 numpy
 Pillow
 PyMuPDF
-language-tool-python
+deep-translator
+reportlab
